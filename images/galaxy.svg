@@ -430,25 +430,28 @@
     <text x="34" y="114" class="sans" font-size="13" font-weight="600" fill="#a5b4fc">Freelance developer · Information Systems @ UFPI</text>
     <text x="34" y="136" class="sans" font-size="11.5" fill="#a5b4fc" opacity=".85">Each star is a public repository, colored by language.</text>
     <text x="34" y="158" class="mono" font-size="11.5" fill="#a5b4fc" opacity=".85">$ turning ideas into digital solutions<tspan class="cursor" fill="#818cf8">_</tspan></text>
-    <text x="34" y="208" class="mono" font-size="10" font-weight="700" letter-spacing="2" fill="#a5b4fc">ARMS · 32 REPOS</text>
-    <circle cx="40" cy="232" r="5" fill="#9aa7b8"/>
-    <text x="54" y="236" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">C</text>
-    <text x="170" y="236" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">41%</text>
-    <circle cx="40" cy="253" r="5" fill="#4f8fd6"/>
-    <text x="54" y="257" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Python</text>
-    <text x="170" y="257" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">34%</text>
-    <circle cx="40" cy="274" r="5" fill="#00add8"/>
-    <text x="54" y="278" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Go</text>
-    <text x="170" y="278" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">6%</text>
-    <circle cx="40" cy="295" r="5" fill="#8f7fd0"/>
-    <text x="54" y="299" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Haskell</text>
-    <text x="170" y="299" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">6%</text>
-    <circle cx="40" cy="316" r="5" fill="#d0607e"/>
-    <text x="54" y="320" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Prolog</text>
-    <text x="170" y="320" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">6%</text>
-    <circle cx="40" cy="337" r="5" fill="#a5b4fc"/>
-    <text x="54" y="341" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Others</text>
-    <text x="170" y="341" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">6%</text>
+    <text x="34" y="200" class="mono" font-size="10" font-weight="700" letter-spacing="2" fill="#a5b4fc">ARMS · 32 REPOS</text>
+    <circle cx="40" cy="224" r="5" fill="#9aa7b8"/>
+    <text x="54" y="228" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">C</text>
+    <text x="170" y="228" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">41%</text>
+    <circle cx="40" cy="244" r="5" fill="#4f8fd6"/>
+    <text x="54" y="248" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Python</text>
+    <text x="170" y="248" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">34%</text>
+    <circle cx="40" cy="264" r="5" fill="#00add8"/>
+    <text x="54" y="268" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Go</text>
+    <text x="170" y="268" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">6%</text>
+    <circle cx="40" cy="284" r="5" fill="#8f7fd0"/>
+    <text x="54" y="288" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Haskell</text>
+    <text x="170" y="288" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">6%</text>
+    <circle cx="40" cy="304" r="5" fill="#d0607e"/>
+    <text x="54" y="308" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Prolog</text>
+    <text x="170" y="308" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">6%</text>
+    <circle cx="40" cy="324" r="5" fill="#dea584"/>
+    <text x="54" y="328" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Rust</text>
+    <text x="170" y="328" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">3%</text>
+    <circle cx="40" cy="344" r="5" fill="#a5b4fc"/>
+    <text x="54" y="348" class="sans" font-size="12" font-weight="700" fill="#e0e7ff">Others</text>
+    <text x="170" y="348" class="mono" font-size="11" fill="#a5b4fc" text-anchor="end">3%</text>
   </g>
   <rect x=".5" y=".5" width="859" height="379" rx="19.5" fill="none" stroke="#818cf8" stroke-opacity=".62"/>
 </svg>

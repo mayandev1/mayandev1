@@ -17,7 +17,7 @@ Brightest stars
 Elements
 --------
 
-<img src="images/stack.svg" alt="Tech stack: React, Next.js, TypeScript, JavaScript, Tailwind, Vite, Node.js, Python, Go, Cloudflare Workers, Supabase, PostgreSQL, Docker, Vercel, Netlify, Nginx, Git, GitHub Actions, Linux, VS Code" width="100%">
+<img src="images/stack.svg" alt="Tech stack: React, Next.js, TypeScript, JavaScript, Tailwind, Vite, Node.js, Python, Go, Rust, Cloudflare Workers, Supabase, PostgreSQL, Docker, Vercel, Netlify, Nginx, Git, GitHub Actions, Linux, VS Code" width="100%">
 
 From university
 ---------------
