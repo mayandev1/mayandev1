@@ -5,14 +5,14 @@ Freelance developer · Information Systems @ UFPI · Picos, Piauí
 
 <img src="images/galaxy.svg" alt="Repository galaxy: Mayan Gomes, freelance developer. Each star is a public repository, colored by language." width="100%">
 
-**33** public repositories in **7** languages, **3** client projects shipped and **1** drum kit for when the code won't compile 🥁
+**33** public repositories in **7** languages, **5** featured projects and **1** drum kit for when the code won't compile 🥁
 
 I like to understand the problem before writing the code, and I take projects from the first conversation all the way to production. Mostly into **backend, application architecture and digital products**.
 
 Brightest stars
 ---------------
 
-<img src="images/projects.svg" alt="Featured client projects: Agrimaq management system, G and R wedding website and Barraca do Zezim e-commerce. The repositories are private." width="100%">
+<img src="images/projects.svg" alt="Featured projects: Agrimaq management system, G and R wedding website, Barraca do Zezim e-commerce, Cashlytics personal finance dashboard and DolWella cake shop MVP. The repositories are private." width="100%">
 
 Elements
 --------
