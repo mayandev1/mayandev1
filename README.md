@@ -12,7 +12,7 @@ I like to understand the problem before writing the code, and I take projects fr
 Brightest stars
 ---------------
 
-<img src="images/projects.svg" alt="Featured projects: Agrimaq management system, G and R wedding website, Barraca do Zezim e-commerce, Cashlytics personal finance dashboard and DolWella cake shop MVP. The repositories are private." width="100%">
+<img src="images/projects.svg" alt="Featured projects: ERP Agrimaq, G and R wedding website, Barraca do Zezim e-commerce, Cashlytics personal finance dashboard and DolWella cake shop MVP. The repositories are private." width="100%">
 
 Elements
 --------
